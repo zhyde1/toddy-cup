@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-11-28T19:06:23-05:00",
+ "updated": "2026-11-28T19:11:26-05:00",
  "current_period": 6,
  "cats": [
   {
@@ -1095,15 +1095,15 @@
       "a": {
        "PTS": 382.0,
        "AST": 108.0,
-       "REB": 164.0,
+       "REB": 167.0,
        "3PM": 44.0,
        "STL": 23.0,
        "BLK": 15.0,
-       "FG%": 0.47297297297297297,
+       "FG%": 0.4713804713804714,
        "FT%": 0.7631578947368421,
        "TO": 58.0,
        "FGM": 140.0,
-       "FGA": 296.0,
+       "FGA": 297.0,
        "FTM": 58.0,
        "FTA": 76.0
       },
@@ -1250,7 +1250,7 @@
        "BLK": 12.0,
        "FG%": 0.48484848484848486,
        "FT%": 0.8303571428571429,
-       "TO": 56.0,
+       "TO": 57.0,
        "FGM": 160.0,
        "FGA": 330.0,
        "FTM": 93.0,
@@ -1309,19 +1309,19 @@
        "FTA": 87.0
       },
       "b": {
-       "PTS": 527.0,
+       "PTS": 529.0,
        "AST": 122.0,
        "REB": 206.0,
        "3PM": 48.0,
        "STL": 26.0,
        "BLK": 17.0,
-       "FG%": 0.4936708860759494,
-       "FT%": 0.8317757009345794,
-       "TO": 67.0,
+       "FG%": 0.49242424242424243,
+       "FT%": 0.8348623853211009,
+       "TO": 68.0,
        "FGM": 195.0,
-       "FGA": 395.0,
-       "FTM": 89.0,
-       "FTA": 107.0
+       "FGA": 396.0,
+       "FTM": 91.0,
+       "FTA": 109.0
       }
      },
      "cat_results": {
@@ -1436,11 +1436,11 @@
      "BLK": 15.0,
      "STL": 23.0,
      "AST": 108.0,
-     "OREB": 27.0,
-     "DREB": 137.0,
+     "OREB": 28.0,
+     "DREB": 139.0,
      "TO": 58.0,
      "FGM": 140.0,
-     "FGA": 296.0,
+     "FGA": 297.0,
      "FTM": 58.0,
      "FTA": 76.0,
      "3PM": 44.0
@@ -1466,7 +1466,7 @@
      "AST": 102.0,
      "OREB": 31.0,
      "DREB": 117.0,
-     "TO": 56.0,
+     "TO": 57.0,
      "FGM": 160.0,
      "FGA": 330.0,
      "FTM": 93.0,
@@ -1474,17 +1474,17 @@
      "3PM": 47.0
     },
     "10": {
-     "PTS": 527.0,
+     "PTS": 529.0,
      "BLK": 17.0,
      "STL": 26.0,
      "AST": 122.0,
      "OREB": 47.0,
      "DREB": 159.0,
-     "TO": 67.0,
+     "TO": 68.0,
      "FGM": 195.0,
-     "FGA": 395.0,
-     "FTM": 89.0,
-     "FTA": 107.0,
+     "FGA": 396.0,
+     "FTM": 91.0,
+     "FTA": 109.0,
      "3PM": 48.0
     },
     "7": {
@@ -1853,7 +1853,7 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 1911
+      "value": 1913
      },
      {
       "manager": "Dakota",
@@ -2019,7 +2019,7 @@
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 685
+      "value": 688
      },
      {
       "manager": "Parsa",
@@ -2342,8 +2342,8 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 0.48756218905472637,
-      "detail": "686/1407"
+      "value": 0.4872159090909091,
+      "detail": "686/1408"
      },
      {
       "manager": "Daniel",
@@ -2370,8 +2370,8 @@
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 0.46759941089838,
-      "detail": "635/1358"
+      "value": 0.4672553348050037,
+      "detail": "635/1359"
      },
      {
       "manager": "Zak",
@@ -2444,8 +2444,8 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 0.8009259259259259,
-      "detail": "346/432"
+      "value": 0.8018433179723502,
+      "detail": "348/434"
      },
      {
       "manager": "Drew",
@@ -2516,12 +2516,6 @@
       "team": "Kess my Balls",
       "conference": "Teaquila",
       "value": 211
-     },
-     {
-      "manager": "Evan",
-      "team": "Porter? I hardly know her",
-      "conference": "Ginseng",
-      "value": 211
      }
     ],
     "all": [
@@ -2559,7 +2553,7 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 229
+      "value": 230
      },
      {
       "manager": "Zak",
@@ -2574,15 +2568,15 @@
       "value": 216
      },
      {
-      "manager": "Dakota",
-      "team": "Kess my Balls",
-      "conference": "Teaquila",
-      "value": 211
-     },
-     {
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
+      "value": 212
+     },
+     {
+      "manager": "Dakota",
+      "team": "Kess my Balls",
+      "conference": "Teaquila",
       "value": 211
      }
     ]
