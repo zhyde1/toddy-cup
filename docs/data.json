@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-11-29T22:51:49-05:00",
+ "updated": "2026-11-29T22:56:54-05:00",
  "current_period": 6,
  "cats": [
   {
@@ -1160,17 +1160,17 @@
      },
      "stats": {
       "a": {
-       "PTS": 605.0,
+       "PTS": 609.0,
        "AST": 129.0,
        "REB": 179.0,
        "3PM": 58.0,
        "STL": 34.0,
        "BLK": 24.0,
-       "FG%": 0.49776785714285715,
+       "FG%": 0.5,
        "FT%": 0.8278688524590164,
-       "TO": 64.0,
-       "FGM": 223.0,
-       "FGA": 448.0,
+       "TO": 65.0,
+       "FGM": 225.0,
+       "FGA": 450.0,
        "FTM": 101.0,
        "FTA": 122.0
       },
@@ -1446,15 +1446,15 @@
      "3PM": 60.0
     },
     "2": {
-     "PTS": 605.0,
+     "PTS": 609.0,
      "BLK": 24.0,
      "STL": 34.0,
      "AST": 129.0,
      "OREB": 36.0,
      "DREB": 143.0,
-     "TO": 64.0,
-     "FGM": 223.0,
-     "FGA": 448.0,
+     "TO": 65.0,
+     "FGM": 225.0,
+     "FGA": 450.0,
      "FTM": 101.0,
      "FTA": 122.0,
      "3PM": 58.0
@@ -1491,7 +1491,7 @@
      "PTS": 820.0,
      "BLK": 31.0,
      "STL": 40.0,
-     "AST": 165.0,
+     "AST": 166.0,
      "OREB": 44.0,
      "DREB": 149.0,
      "TO": 79.0,
@@ -1841,7 +1841,7 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 2116
+      "value": 2120
      },
      {
       "manager": "Evan",
@@ -1924,7 +1924,7 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 528
+      "value": 529
      },
      {
       "manager": "Luke",
@@ -2311,8 +2311,8 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 0.4908735332464146,
-      "detail": "753/1534"
+      "value": 0.4915364583333333,
+      "detail": "755/1536"
      }
     ],
     "least": [
@@ -2329,8 +2329,8 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 0.4908735332464146,
-      "detail": "753/1534"
+      "value": 0.4915364583333333,
+      "detail": "755/1536"
      },
      {
       "manager": "Parsa",
@@ -2529,7 +2529,7 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 259
+      "value": 260
      },
      {
       "manager": "David",
