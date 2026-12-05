@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-04T20:10:46-05:00",
+ "updated": "2026-12-04T20:15:49-05:00",
  "current_period": 7,
  "cats": [
   {
@@ -1611,17 +1611,17 @@
        "FTA": 85.0
       },
       "b": {
-       "PTS": 469.0,
+       "PTS": 471.0,
        "AST": 104.0,
        "REB": 185.0,
        "3PM": 43.0,
        "STL": 37.0,
        "BLK": 17.0,
-       "FG%": 0.49557522123893805,
+       "FG%": 0.4970588235294118,
        "FT%": 0.8411214953271028,
        "TO": 44.0,
-       "FGM": 168.0,
-       "FGA": 339.0,
+       "FGM": 169.0,
+       "FGA": 340.0,
        "FTM": 90.0,
        "FTA": 107.0
       }
@@ -1679,7 +1679,7 @@
       },
       "b": {
        "PTS": 389.0,
-       "AST": 116.0,
+       "AST": 117.0,
        "REB": 161.0,
        "3PM": 23.0,
        "STL": 29.0,
@@ -1745,23 +1745,23 @@
        "FTA": 108.0
       },
       "b": {
-       "PTS": 452.0,
+       "PTS": 457.0,
        "AST": 82.0,
-       "REB": 156.0,
+       "REB": 157.0,
        "3PM": 42.0,
        "STL": 31.0,
        "BLK": 13.0,
-       "FG%": 0.5440251572327044,
-       "FT%": 0.7804878048780488,
+       "FG%": 0.5434782608695652,
+       "FT%": 0.7831325301204819,
        "TO": 48.0,
-       "FGM": 173.0,
-       "FGA": 318.0,
-       "FTM": 64.0,
-       "FTA": 82.0
+       "FGM": 175.0,
+       "FGA": 322.0,
+       "FTM": 65.0,
+       "FTA": 83.0
       }
      },
      "cat_results": {
-      "PTS": "a",
+      "PTS": "b",
       "AST": "a",
       "REB": "b",
       "3PM": "a",
@@ -1772,13 +1772,13 @@
       "TO": "b"
      },
      "score": {
-      "a": 5,
-      "b": 4,
+      "a": 4,
+      "b": 5,
       "ties": 0
      },
      "winner": null,
      "tiebreak": null,
-     "leader": "a"
+     "leader": "b"
     }
    ],
    "byes": [
@@ -1843,7 +1843,7 @@
      "PTS": 389.0,
      "BLK": 17.0,
      "STL": 29.0,
-     "AST": 116.0,
+     "AST": 117.0,
      "OREB": 35.0,
      "DREB": 126.0,
      "TO": 57.0,
@@ -1899,10 +1899,10 @@
      "PTS": 363.0,
      "BLK": 18.0,
      "STL": 25.0,
-     "AST": 104.0,
+     "AST": 105.0,
      "OREB": 17.0,
      "DREB": 87.0,
-     "TO": 54.0,
+     "TO": 55.0,
      "FGM": 131.0,
      "FGA": 277.0,
      "FTM": 62.0,
@@ -1910,31 +1910,31 @@
      "3PM": 39.0
     },
     "5": {
-     "PTS": 469.0,
+     "PTS": 471.0,
      "BLK": 17.0,
      "STL": 37.0,
      "AST": 104.0,
      "OREB": 46.0,
      "DREB": 139.0,
      "TO": 44.0,
-     "FGM": 168.0,
-     "FGA": 339.0,
+     "FGM": 169.0,
+     "FGA": 340.0,
      "FTM": 90.0,
      "FTA": 107.0,
      "3PM": 43.0
     },
     "10": {
-     "PTS": 452.0,
+     "PTS": 457.0,
      "BLK": 13.0,
      "STL": 31.0,
      "AST": 82.0,
      "OREB": 38.0,
-     "DREB": 118.0,
+     "DREB": 119.0,
      "TO": 48.0,
-     "FGM": 173.0,
-     "FGA": 318.0,
-     "FTM": 64.0,
-     "FTA": 82.0,
+     "FGM": 175.0,
+     "FGA": 322.0,
+     "FTM": 65.0,
+     "FTA": 83.0,
      "3PM": 42.0
     }
    }
@@ -2173,13 +2173,13 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 2551
+      "value": 2556
      },
      {
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 2537
+      "value": 2539
      },
      {
       "manager": "Drew",
@@ -2274,13 +2274,13 @@
       "manager": "Daniel",
       "team": "Extra Milky Fruit Coops",
       "conference": "Ginseng",
-      "value": 562
+      "value": 563
      },
      {
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 555
+      "value": 556
      },
      {
       "manager": "Evan",
@@ -2339,7 +2339,7 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 881
+      "value": 882
      },
      {
       "manager": "Daniel",
@@ -2637,8 +2637,8 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 0.49599144842330306,
-      "detail": "928/1871"
+      "value": 0.496,
+      "detail": "930/1875"
      }
     ],
     "least": [
@@ -2655,8 +2655,8 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 0.49599144842330306,
-      "detail": "928/1871"
+      "value": 0.496,
+      "detail": "930/1875"
      },
      {
       "manager": "Drew",
@@ -2669,8 +2669,8 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 0.48272305312016506,
-      "detail": "936/1939"
+      "value": 0.4829896907216495,
+      "detail": "937/1940"
      },
      {
       "manager": "Daniel",
@@ -2764,8 +2764,8 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 0.8,
-      "detail": "436/545"
+      "value": 0.8003663003663004,
+      "detail": "437/546"
      },
      {
       "manager": "Drew",
@@ -2855,7 +2855,7 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 314
+      "value": 315
      },
      {
       "manager": "David",
