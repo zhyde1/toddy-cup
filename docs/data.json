@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-04T19:45:31-05:00",
+ "updated": "2026-12-04T19:50:34-05:00",
  "current_period": 7,
  "cats": [
   {
@@ -1529,17 +1529,17 @@
      },
      "stats": {
       "a": {
-       "PTS": 259.0,
+       "PTS": 262.0,
        "AST": 88.0,
        "REB": 99.0,
-       "3PM": 32.0,
+       "3PM": 33.0,
        "STL": 12.0,
        "BLK": 8.0,
-       "FG%": 0.5025906735751295,
+       "FG%": 0.5051546391752577,
        "FT%": 0.6470588235294118,
        "TO": 37.0,
-       "FGM": 97.0,
-       "FGA": 193.0,
+       "FGM": 98.0,
+       "FGA": 194.0,
        "FTM": 33.0,
        "FTA": 51.0
       },
@@ -1563,7 +1563,7 @@
       "PTS": "b",
       "AST": "b",
       "REB": "b",
-      "3PM": "tie",
+      "3PM": "a",
       "STL": "b",
       "BLK": "b",
       "FG%": "a",
@@ -1571,9 +1571,9 @@
       "TO": "a"
      },
      "score": {
-      "a": 2,
+      "a": 3,
       "b": 6,
-      "ties": 1
+      "ties": 0
      },
      "winner": null,
      "tiebreak": null,
@@ -1617,11 +1617,11 @@
        "3PM": 42.0,
        "STL": 37.0,
        "BLK": 17.0,
-       "FG%": 0.49698795180722893,
+       "FG%": 0.4954954954954955,
        "FT%": 0.8411214953271028,
        "TO": 43.0,
        "FGM": 165.0,
-       "FGA": 332.0,
+       "FGA": 333.0,
        "FTM": 90.0,
        "FTA": 107.0
       }
@@ -1826,18 +1826,18 @@
      "3PM": 32.0
     },
     "1": {
-     "PTS": 259.0,
+     "PTS": 262.0,
      "BLK": 8.0,
      "STL": 12.0,
      "AST": 88.0,
      "OREB": 17.0,
      "DREB": 82.0,
      "TO": 37.0,
-     "FGM": 97.0,
-     "FGA": 193.0,
+     "FGM": 98.0,
+     "FGA": 194.0,
      "FTM": 33.0,
      "FTA": 51.0,
-     "3PM": 32.0
+     "3PM": 33.0
     },
     "8": {
      "PTS": 385.0,
@@ -1901,7 +1901,7 @@
      "STL": 24.0,
      "AST": 101.0,
      "OREB": 17.0,
-     "DREB": 86.0,
+     "DREB": 87.0,
      "TO": 53.0,
      "FGM": 131.0,
      "FGA": 276.0,
@@ -1918,7 +1918,7 @@
      "DREB": 139.0,
      "TO": 43.0,
      "FGM": 165.0,
-     "FGA": 332.0,
+     "FGA": 333.0,
      "FTM": 90.0,
      "FTA": 107.0,
      "3PM": 42.0
@@ -2203,7 +2203,7 @@
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 2125
+      "value": 2128
      },
      {
       "manager": "Luke",
@@ -2369,7 +2369,7 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 780
+      "value": 781
      },
      {
       "manager": "David",
@@ -2446,7 +2446,7 @@
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 225
+      "value": 226
      },
      {
       "manager": "Luke",
@@ -2669,8 +2669,8 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 0.4829192546583851,
-      "detail": "933/1932"
+      "value": 0.4826694257630626,
+      "detail": "933/1933"
      },
      {
       "manager": "Daniel",
@@ -2690,8 +2690,8 @@
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 0.4706235011990408,
-      "detail": "785/1668"
+      "value": 0.47094068304373876,
+      "detail": "786/1669"
      },
      {
       "manager": "Zak",
