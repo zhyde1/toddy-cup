@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-06T17:06:17-05:00",
+ "updated": "2026-12-06T17:11:21-05:00",
  "current_period": 7,
  "cats": [
   {
@@ -1597,10 +1597,10 @@
      "stats": {
       "a": {
        "PTS": 498.0,
-       "AST": 136.0,
+       "AST": 137.0,
        "REB": 161.0,
        "3PM": 59.0,
-       "STL": 33.0,
+       "STL": 34.0,
        "BLK": 16.0,
        "FG%": 0.4666666666666667,
        "FT%": 0.7672413793103449,
@@ -1612,16 +1612,16 @@
       },
       "b": {
        "PTS": 551.0,
-       "AST": 120.0,
+       "AST": 122.0,
        "REB": 223.0,
        "3PM": 57.0,
        "STL": 41.0,
        "BLK": 17.0,
-       "FG%": 0.49625935162094764,
+       "FG%": 0.49379652605459057,
        "FT%": 0.8,
        "TO": 54.0,
        "FGM": 199.0,
-       "FGA": 401.0,
+       "FGA": 403.0,
        "FTM": 96.0,
        "FTA": 120.0
       }
@@ -1730,17 +1730,17 @@
      },
      "stats": {
       "a": {
-       "PTS": 517.0,
+       "PTS": 521.0,
        "AST": 115.0,
-       "REB": 153.0,
+       "REB": 154.0,
        "3PM": 53.0,
-       "STL": 28.0,
+       "STL": 27.0,
        "BLK": 20.0,
-       "FG%": 0.44862155388471175,
+       "FG%": 0.4502487562189055,
        "FT%": 0.828125,
        "TO": 66.0,
-       "FGM": 179.0,
-       "FGA": 399.0,
+       "FGM": 181.0,
+       "FGA": 402.0,
        "FTM": 106.0,
        "FTA": 128.0
       },
@@ -1798,15 +1798,15 @@
    "note": null,
    "raw": {
     "9": {
-     "PTS": 517.0,
+     "PTS": 521.0,
      "BLK": 20.0,
-     "STL": 28.0,
+     "STL": 27.0,
      "AST": 115.0,
-     "OREB": 34.0,
+     "OREB": 35.0,
      "DREB": 119.0,
      "TO": 66.0,
-     "FGM": 179.0,
-     "FGA": 399.0,
+     "FGM": 181.0,
+     "FGA": 402.0,
      "FTM": 106.0,
      "FTA": 128.0,
      "3PM": 53.0
@@ -1870,8 +1870,8 @@
     "4": {
      "PTS": 498.0,
      "BLK": 16.0,
-     "STL": 33.0,
-     "AST": 136.0,
+     "STL": 34.0,
+     "AST": 137.0,
      "OREB": 33.0,
      "DREB": 128.0,
      "TO": 63.0,
@@ -1913,12 +1913,12 @@
      "PTS": 551.0,
      "BLK": 17.0,
      "STL": 41.0,
-     "AST": 120.0,
+     "AST": 122.0,
      "OREB": 54.0,
      "DREB": 169.0,
      "TO": 54.0,
      "FGM": 199.0,
-     "FGA": 401.0,
+     "FGA": 403.0,
      "FTM": 96.0,
      "FTA": 120.0,
      "3PM": 57.0
@@ -2161,7 +2161,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 2807
+      "value": 2811
      },
      {
       "manager": "Evan",
@@ -2262,7 +2262,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 630
+      "value": 631
      },
      {
       "manager": "Daniel",
@@ -2274,7 +2274,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 584
+      "value": 586
      },
      {
       "manager": "Evan",
@@ -2327,7 +2327,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 955
+      "value": 956
      },
      {
       "manager": "Luke",
@@ -2499,7 +2499,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 167
+      "value": 166
      },
      {
       "manager": "Luke",
@@ -2529,7 +2529,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 149
+      "value": 150
      },
      {
       "manager": "Evan",
@@ -2669,8 +2669,8 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 0.4832583708145927,
-      "detail": "967/2001"
+      "value": 0.48277583624563153,
+      "detail": "967/2003"
      },
      {
       "manager": "Evan",
@@ -2711,8 +2711,8 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 0.45846718678292797,
-      "detail": "999/2179"
+      "value": 0.45875343721356554,
+      "detail": "1001/2182"
      },
      {
       "manager": "Luke",
