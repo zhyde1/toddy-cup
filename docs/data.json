@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-06T16:05:32-05:00",
+ "updated": "2026-12-06T16:10:36-05:00",
  "current_period": 7,
  "cats": [
   {
@@ -1598,7 +1598,7 @@
       "a": {
        "PTS": 477.0,
        "AST": 127.0,
-       "REB": 151.0,
+       "REB": 154.0,
        "3PM": 58.0,
        "STL": 32.0,
        "BLK": 16.0,
@@ -1613,15 +1613,15 @@
       "b": {
        "PTS": 534.0,
        "AST": 119.0,
-       "REB": 219.0,
+       "REB": 220.0,
        "3PM": 54.0,
-       "STL": 38.0,
+       "STL": 40.0,
        "BLK": 17.0,
-       "FG%": 0.4961636828644501,
+       "FG%": 0.49238578680203043,
        "FT%": 0.8,
-       "TO": 49.0,
+       "TO": 50.0,
        "FGM": 194.0,
-       "FGA": 391.0,
+       "FGA": 394.0,
        "FTM": 92.0,
        "FTA": 115.0
       }
@@ -1854,7 +1854,7 @@
      "3PM": 29.0
     },
     "3": {
-     "PTS": 635.0,
+     "PTS": 636.0,
      "BLK": 20.0,
      "STL": 25.0,
      "AST": 110.0,
@@ -1863,8 +1863,8 @@
      "TO": 63.0,
      "FGM": 224.0,
      "FGA": 426.0,
-     "FTM": 104.0,
-     "FTA": 125.0,
+     "FTM": 105.0,
+     "FTA": 127.0,
      "3PM": 83.0
     },
     "4": {
@@ -1872,8 +1872,8 @@
      "BLK": 16.0,
      "STL": 32.0,
      "AST": 127.0,
-     "OREB": 31.0,
-     "DREB": 120.0,
+     "OREB": 32.0,
+     "DREB": 122.0,
      "TO": 61.0,
      "FGM": 167.0,
      "FGA": 360.0,
@@ -1912,13 +1912,13 @@
     "5": {
      "PTS": 534.0,
      "BLK": 17.0,
-     "STL": 38.0,
+     "STL": 40.0,
      "AST": 119.0,
-     "OREB": 53.0,
+     "OREB": 54.0,
      "DREB": 166.0,
-     "TO": 49.0,
+     "TO": 50.0,
      "FGM": 194.0,
-     "FGA": 391.0,
+     "FGA": 394.0,
      "FTM": 92.0,
      "FTA": 115.0,
      "3PM": 54.0
@@ -2167,7 +2167,7 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 2748
+      "value": 2749
      },
      {
       "manager": "Dakota",
@@ -2305,7 +2305,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 1110
+      "value": 1111
      }
     ],
     "least": [
@@ -2321,7 +2321,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 1110
+      "value": 1111
      },
      {
       "manager": "Omar",
@@ -2348,16 +2348,16 @@
       "value": 886
      },
      {
+      "manager": "Zak",
+      "team": "Alpee anD uren",
+      "conference": "Teaquila",
+      "value": 859
+     },
+     {
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
       "value": 858
-     },
-     {
-      "manager": "Zak",
-      "team": "Alpee anD uren",
-      "conference": "Teaquila",
-      "value": 856
      },
      {
       "manager": "Evan",
@@ -2471,7 +2471,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 176
+      "value": 178
      }
     ],
     "least": [
@@ -2487,7 +2487,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 176
+      "value": 178
      },
      {
       "manager": "Drew",
@@ -2669,8 +2669,8 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 0.4831742842792566,
-      "detail": "962/1991"
+      "value": 0.48244734202607825,
+      "detail": "962/1994"
      },
      {
       "manager": "Evan",
@@ -2732,8 +2732,8 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 0.8422876949740035,
-      "detail": "486/577"
+      "value": 0.8411053540587219,
+      "detail": "487/579"
      }
     ],
     "least": [
@@ -2750,8 +2750,8 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 0.8422876949740035,
-      "detail": "486/577"
+      "value": 0.8411053540587219,
+      "detail": "487/579"
      },
      {
       "manager": "David",
@@ -2835,7 +2835,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 279
+      "value": 280
      }
     ],
     "all": [
@@ -2897,7 +2897,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 279
+      "value": 280
      }
     ]
    }
