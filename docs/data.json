@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-06T00:03:41-05:00",
+ "updated": "2026-12-06T00:08:44-05:00",
  "current_period": 7,
  "cats": [
   {
@@ -1550,11 +1550,11 @@
        "3PM": 42.0,
        "STL": 32.0,
        "BLK": 25.0,
-       "FG%": 0.4414715719063545,
+       "FG%": 0.44,
        "FT%": 0.7157894736842105,
        "TO": 49.0,
        "FGM": 132.0,
-       "FGA": 299.0,
+       "FGA": 300.0,
        "FTM": 68.0,
        "FTA": 95.0
       }
@@ -1680,7 +1680,7 @@
       "b": {
        "PTS": 490.0,
        "AST": 141.0,
-       "REB": 199.0,
+       "REB": 200.0,
        "3PM": 29.0,
        "STL": 33.0,
        "BLK": 19.0,
@@ -1820,7 +1820,7 @@
      "DREB": 124.0,
      "TO": 49.0,
      "FGM": 132.0,
-     "FGA": 299.0,
+     "FGA": 300.0,
      "FTM": 68.0,
      "FTA": 95.0,
      "3PM": 42.0
@@ -1845,7 +1845,7 @@
      "STL": 33.0,
      "AST": 141.0,
      "OREB": 42.0,
-     "DREB": 157.0,
+     "DREB": 158.0,
      "TO": 66.0,
      "FGM": 185.0,
      "FGA": 390.0,
@@ -1854,18 +1854,18 @@
      "3PM": 29.0
     },
     "3": {
-     "PTS": 622.0,
+     "PTS": 625.0,
      "BLK": 20.0,
      "STL": 25.0,
      "AST": 108.0,
      "OREB": 32.0,
      "DREB": 114.0,
      "TO": 62.0,
-     "FGM": 218.0,
-     "FGA": 417.0,
+     "FGM": 219.0,
+     "FGA": 418.0,
      "FTM": 104.0,
      "FTA": 125.0,
-     "3PM": 82.0
+     "3PM": 83.0
     },
     "4": {
      "PTS": 464.0,
@@ -2167,7 +2167,7 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 2735
+      "value": 2738
      },
      {
       "manager": "Dakota",
@@ -2336,16 +2336,16 @@
       "value": 940
      },
      {
-      "manager": "Parsa",
-      "team": "Vagiannis",
+      "manager": "Daniel",
+      "team": "Extra Milky Fruit Coops",
       "conference": "Ginseng",
       "value": 886
      },
      {
-      "manager": "Daniel",
-      "team": "Extra Milky Fruit Coops",
+      "manager": "Parsa",
+      "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 885
+      "value": 886
      },
      {
       "manager": "Will",
@@ -2410,7 +2410,7 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 333
+      "value": 334
      },
      {
       "manager": "Omar",
@@ -2646,8 +2646,8 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 0.45588235294117646,
-      "detail": "806/1768"
+      "value": 0.4556246466930469,
+      "detail": "806/1769"
      }
     ],
     "all": [
@@ -2676,8 +2676,8 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 0.48044132397191575,
-      "detail": "958/1994"
+      "value": 0.4807017543859649,
+      "detail": "959/1995"
      },
      {
       "manager": "Daniel",
@@ -2718,8 +2718,8 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 0.45588235294117646,
-      "detail": "806/1768"
+      "value": 0.4556246466930469,
+      "detail": "806/1769"
      }
     ]
    },
