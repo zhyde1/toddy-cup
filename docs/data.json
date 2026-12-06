@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-06T15:55:24-05:00",
+ "updated": "2026-12-06T16:00:28-05:00",
  "current_period": 7,
  "cats": [
   {
@@ -1596,19 +1596,19 @@
      },
      "stats": {
       "a": {
-       "PTS": 475.0,
+       "PTS": 477.0,
        "AST": 127.0,
        "REB": 151.0,
        "3PM": 58.0,
        "STL": 34.0,
        "BLK": 15.0,
        "FG%": 0.4638888888888889,
-       "FT%": 0.7614678899082569,
+       "FT%": 0.7657657657657657,
        "TO": 61.0,
        "FGM": 167.0,
        "FGA": 360.0,
-       "FTM": 83.0,
-       "FTA": 109.0
+       "FTM": 85.0,
+       "FTA": 111.0
       },
       "b": {
        "PTS": 534.0,
@@ -1730,17 +1730,17 @@
      },
      "stats": {
       "a": {
-       "PTS": 497.0,
+       "PTS": 500.0,
        "AST": 110.0,
        "REB": 149.0,
-       "3PM": 52.0,
+       "3PM": 53.0,
        "STL": 27.0,
        "BLK": 20.0,
-       "FG%": 0.4524421593830334,
+       "FG%": 0.45268542199488493,
        "FT%": 0.8230088495575221,
        "TO": 63.0,
-       "FGM": 176.0,
-       "FGA": 389.0,
+       "FGM": 177.0,
+       "FGA": 391.0,
        "FTM": 93.0,
        "FTA": 113.0
       },
@@ -1798,18 +1798,18 @@
    "note": null,
    "raw": {
     "9": {
-     "PTS": 497.0,
+     "PTS": 500.0,
      "BLK": 20.0,
      "STL": 27.0,
      "AST": 110.0,
      "OREB": 31.0,
      "DREB": 118.0,
      "TO": 63.0,
-     "FGM": 176.0,
-     "FGA": 389.0,
+     "FGM": 177.0,
+     "FGA": 391.0,
      "FTM": 93.0,
      "FTA": 113.0,
-     "3PM": 52.0
+     "3PM": 53.0
     },
     "6": {
      "PTS": 376.0,
@@ -1854,21 +1854,21 @@
      "3PM": 29.0
     },
     "3": {
-     "PTS": 631.0,
+     "PTS": 635.0,
      "BLK": 20.0,
      "STL": 25.0,
      "AST": 110.0,
-     "OREB": 32.0,
+     "OREB": 33.0,
      "DREB": 116.0,
-     "TO": 62.0,
-     "FGM": 222.0,
-     "FGA": 422.0,
+     "TO": 63.0,
+     "FGM": 224.0,
+     "FGA": 425.0,
      "FTM": 104.0,
      "FTA": 125.0,
      "3PM": 83.0
     },
     "4": {
-     "PTS": 475.0,
+     "PTS": 477.0,
      "BLK": 15.0,
      "STL": 34.0,
      "AST": 127.0,
@@ -1877,8 +1877,8 @@
      "TO": 61.0,
      "FGM": 167.0,
      "FGA": 360.0,
-     "FTM": 83.0,
-     "FTA": 109.0,
+     "FTM": 85.0,
+     "FTA": 111.0,
      "3PM": 58.0
     },
     "7": {
@@ -2161,13 +2161,13 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 2787
+      "value": 2790
      },
      {
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 2744
+      "value": 2748
      },
      {
       "manager": "Dakota",
@@ -2197,7 +2197,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 2298
+      "value": 2300
      },
      {
       "manager": "Will",
@@ -2363,7 +2363,7 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 806
+      "value": 807
      },
      {
       "manager": "Drew",
@@ -2416,7 +2416,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 278
+      "value": 279
      },
      {
       "manager": "Drew",
@@ -2676,8 +2676,8 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 0.4812406203101551,
-      "detail": "962/1999"
+      "value": 0.48151848151848153,
+      "detail": "964/2002"
      },
      {
       "manager": "Daniel",
@@ -2711,8 +2711,8 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 0.45919778699861685,
-      "detail": "996/2169"
+      "value": 0.45923537540304005,
+      "detail": "997/2171"
      },
      {
       "manager": "Luke",
@@ -2782,18 +2782,18 @@
       "detail": "517/654"
      },
      {
+      "manager": "Zak",
+      "team": "Alpee anD uren",
+      "conference": "Teaquila",
+      "value": 0.7700205338809035,
+      "detail": "375/487"
+     },
+     {
       "manager": "Daniel",
       "team": "Extra Milky Fruit Coops",
       "conference": "Ginseng",
       "value": 0.7691056910569106,
       "detail": "473/615"
-     },
-     {
-      "manager": "Zak",
-      "team": "Alpee anD uren",
-      "conference": "Teaquila",
-      "value": 0.7690721649484537,
-      "detail": "373/485"
      },
      {
       "manager": "Will",
@@ -2867,7 +2867,7 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 304
+      "value": 305
      },
      {
       "manager": "Zak",
