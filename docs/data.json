@@ -1,8 +1,8 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-06T23:21:33-05:00",
- "current_period": 7,
+ "updated": "2026-12-07T03:08:35-05:00",
+ "current_period": 8,
  "cats": [
   {
    "key": "PTS",
@@ -61,10 +61,10 @@
      "conference": "Teaquila",
      "team": "Kess my Balls",
      "rank": 1,
-     "w": 2,
+     "w": 3,
      "l": 0,
      "t": 0,
-     "cats": 13,
+     "cats": 21,
      "clinched": false,
      "eliminated": false
     },
@@ -87,10 +87,10 @@
      "conference": "Teaquila",
      "team": "Cunin' Too Quickley",
      "rank": 3,
-     "w": 1,
+     "w": 2,
      "l": 1,
      "t": 0,
-     "cats": 11,
+     "cats": 16,
      "clinched": false,
      "eliminated": false
     },
@@ -101,11 +101,11 @@
      "team": "Ant's in my pants",
      "rank": 4,
      "w": 1,
-     "l": 2,
+     "l": 3,
      "t": 0,
-     "cats": 11,
+     "cats": 15,
      "clinched": false,
-     "eliminated": false
+     "eliminated": true
     },
     {
      "manager": "Zak",
@@ -114,11 +114,11 @@
      "team": "Alpee anD uren",
      "rank": 5,
      "w": 0,
-     "l": 2,
+     "l": 3,
      "t": 0,
      "cats": 5,
      "clinched": false,
-     "eliminated": false
+     "eliminated": true
     }
    ]
   },
@@ -127,41 +127,28 @@
    "complete": false,
    "standings": [
     {
-     "manager": "David",
-     "team_id": 7,
-     "conference": "Ginseng",
-     "team": "Big Vic Energy",
-     "rank": 1,
-     "w": 2,
-     "l": 0,
-     "t": 0,
-     "cats": 12,
-     "clinched": false,
-     "eliminated": false
-    },
-    {
      "manager": "Omar",
      "team_id": 9,
      "conference": "Ginseng",
      "team": "Nets and Yahoo",
-     "rank": 2,
-     "w": 2,
+     "rank": 1,
+     "w": 3,
      "l": 0,
      "t": 0,
-     "cats": 12,
-     "clinched": false,
+     "cats": 17,
+     "clinched": true,
      "eliminated": false
     },
     {
-     "manager": "Evan",
-     "team_id": 3,
+     "manager": "David",
+     "team_id": 7,
      "conference": "Ginseng",
-     "team": "Porter? I hardly know her",
-     "rank": 3,
-     "w": 1,
-     "l": 2,
+     "team": "Big Vic Energy",
+     "rank": 2,
+     "w": 2,
+     "l": 1,
      "t": 0,
-     "cats": 13,
+     "cats": 16,
      "clinched": false,
      "eliminated": false
     },
@@ -170,11 +157,24 @@
      "team_id": 10,
      "conference": "Ginseng",
      "team": "Vagiannis",
+     "rank": 3,
+     "w": 1,
+     "l": 2,
+     "t": 0,
+     "cats": 14,
+     "clinched": false,
+     "eliminated": false
+    },
+    {
+     "manager": "Evan",
+     "team_id": 3,
+     "conference": "Ginseng",
+     "team": "Porter? I hardly know her",
      "rank": 4,
      "w": 1,
-     "l": 1,
+     "l": 2,
      "t": 0,
-     "cats": 10,
+     "cats": 13,
      "clinched": false,
      "eliminated": false
     },
@@ -184,10 +184,10 @@
      "conference": "Ginseng",
      "team": "Extra Milky Fruit Coops",
      "rank": 5,
-     "w": 0,
+     "w": 1,
      "l": 3,
      "t": 0,
-     "cats": 7,
+     "cats": 12,
      "clinched": false,
      "eliminated": true
     }
@@ -1507,7 +1507,7 @@
    "period": 7,
    "kind": "group",
    "label": "Week 7",
-   "status": "live",
+   "status": "final",
    "frozen": false,
    "start": "2026-11-30",
    "end": "2026-12-06",
@@ -1575,7 +1575,7 @@
       "b": 5,
       "ties": 0
      },
-     "winner": null,
+     "winner": "b",
      "tiebreak": null,
      "leader": "b"
     },
@@ -1642,7 +1642,7 @@
       "b": 8,
       "ties": 1
      },
-     "winner": null,
+     "winner": "b",
      "tiebreak": null,
      "leader": "b"
     },
@@ -1709,7 +1709,7 @@
       "b": 5,
       "ties": 0
      },
-     "winner": null,
+     "winner": "b",
      "tiebreak": null,
      "leader": "b"
     },
@@ -1776,7 +1776,7 @@
       "b": 4,
       "ties": 0
      },
-     "winner": null,
+     "winner": "a",
      "tiebreak": null,
      "leader": "a"
     }
@@ -1943,7 +1943,7 @@
    "period": 8,
    "kind": "group",
    "label": "Week 8",
-   "status": "upcoming",
+   "status": "live",
    "frozen": false,
    "start": "2026-12-07",
    "end": "2026-12-13",
@@ -1963,11 +1963,57 @@
       "conference": "Teaquila",
       "team": "Alpee anD uren"
      },
-     "stats": null,
-     "cat_results": null,
-     "score": null,
+     "stats": {
+      "a": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      },
+      "b": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      }
+     },
+     "cat_results": {
+      "PTS": "tie",
+      "AST": "tie",
+      "REB": "tie",
+      "3PM": "tie",
+      "STL": "tie",
+      "BLK": "tie",
+      "FG%": "tie",
+      "FT%": "tie",
+      "TO": "tie"
+     },
+     "score": {
+      "a": 0,
+      "b": 0,
+      "ties": 9
+     },
      "winner": null,
-     "tiebreak": null
+     "tiebreak": null,
+     "leader": "tie"
     },
     {
      "conference": "Teaquila",
@@ -1984,11 +2030,57 @@
       "conference": "Teaquila",
       "team": "Kess my Balls"
      },
-     "stats": null,
-     "cat_results": null,
-     "score": null,
+     "stats": {
+      "a": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      },
+      "b": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      }
+     },
+     "cat_results": {
+      "PTS": "tie",
+      "AST": "tie",
+      "REB": "tie",
+      "3PM": "tie",
+      "STL": "tie",
+      "BLK": "tie",
+      "FG%": "tie",
+      "FT%": "tie",
+      "TO": "tie"
+     },
+     "score": {
+      "a": 0,
+      "b": 0,
+      "ties": 9
+     },
      "winner": null,
-     "tiebreak": null
+     "tiebreak": null,
+     "leader": "tie"
     },
     {
      "conference": "Ginseng",
@@ -2005,11 +2097,57 @@
       "conference": "Ginseng",
       "team": "Vagiannis"
      },
-     "stats": null,
-     "cat_results": null,
-     "score": null,
+     "stats": {
+      "a": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      },
+      "b": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      }
+     },
+     "cat_results": {
+      "PTS": "tie",
+      "AST": "tie",
+      "REB": "tie",
+      "3PM": "tie",
+      "STL": "tie",
+      "BLK": "tie",
+      "FG%": "tie",
+      "FT%": "tie",
+      "TO": "tie"
+     },
+     "score": {
+      "a": 0,
+      "b": 0,
+      "ties": 9
+     },
      "winner": null,
-     "tiebreak": null
+     "tiebreak": null,
+     "leader": "tie"
     },
     {
      "conference": "Ginseng",
@@ -2026,11 +2164,57 @@
       "conference": "Ginseng",
       "team": "Nets and Yahoo"
      },
-     "stats": null,
-     "cat_results": null,
-     "score": null,
+     "stats": {
+      "a": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      },
+      "b": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      }
+     },
+     "cat_results": {
+      "PTS": "tie",
+      "AST": "tie",
+      "REB": "tie",
+      "3PM": "tie",
+      "STL": "tie",
+      "BLK": "tie",
+      "FG%": "tie",
+      "FT%": "tie",
+      "TO": "tie"
+     },
+     "score": {
+      "a": 0,
+      "b": 0,
+      "ties": 9
+     },
      "winner": null,
-     "tiebreak": null
+     "tiebreak": null,
+     "leader": "tie"
     }
    ],
    "byes": [
@@ -2048,7 +2232,148 @@
     }
    ],
    "note": null,
-   "raw": {}
+   "raw": {
+    "6": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "1": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "8": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "3": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "4": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "7": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "2": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "5": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "10": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "9": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    }
+   }
   },
   {
    "period": 9,
@@ -2084,16 +2409,16 @@
      "conference": "Ginseng",
      "projected": true,
      "a": {
-      "manager": "David",
-      "team_id": 7,
-      "conference": "Ginseng",
-      "team": "Big Vic Energy"
-     },
-     "b": {
       "manager": "Omar",
       "team_id": 9,
       "conference": "Ginseng",
       "team": "Nets and Yahoo"
+     },
+     "b": {
+      "manager": "David",
+      "team_id": 7,
+      "conference": "Ginseng",
+      "team": "Big Vic Energy"
      },
      "stats": null,
      "cat_results": null,
@@ -2125,9 +2450,10 @@
    4,
    5,
    6,
-   7
+   7,
+   8
   ],
-  "live": "Week 7",
+  "live": "Week 8",
   "complete": false,
   "categories": [
    {
