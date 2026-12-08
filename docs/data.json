@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-07T22:52:54-05:00",
+ "updated": "2026-12-08T15:25:43-05:00",
  "current_period": 8,
  "cats": [
   {
@@ -1508,7 +1508,7 @@
    "kind": "group",
    "label": "Week 7",
    "status": "final",
-   "frozen": false,
+   "frozen": true,
    "start": "2026-11-30",
    "end": "2026-12-06",
    "matchups": [
@@ -1548,7 +1548,7 @@
        "AST": 130.0,
        "REB": 203.0,
        "3PM": 47.0,
-       "STL": 35.0,
+       "STL": 36.0,
        "BLK": 35.0,
        "FG%": 0.45054945054945056,
        "FT%": 0.7363636363636363,
@@ -1680,7 +1680,7 @@
       "b": {
        "PTS": 553.0,
        "AST": 155.0,
-       "REB": 226.0,
+       "REB": 225.0,
        "3PM": 30.0,
        "STL": 38.0,
        "BLK": 21.0,
@@ -1814,7 +1814,7 @@
     "6": {
      "PTS": 456.0,
      "BLK": 35.0,
-     "STL": 35.0,
+     "STL": 36.0,
      "AST": 130.0,
      "OREB": 62.0,
      "DREB": 141.0,
@@ -1845,7 +1845,7 @@
      "STL": 38.0,
      "AST": 155.0,
      "OREB": 50.0,
-     "DREB": 176.0,
+     "DREB": 175.0,
      "TO": 75.0,
      "FGM": 207.0,
      "FGA": 431.0,
@@ -2665,7 +2665,7 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 931
+      "value": 930
      },
      {
       "manager": "Zak",
@@ -2849,7 +2849,7 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 160
+      "value": 161
      },
      {
       "manager": "Parsa",
