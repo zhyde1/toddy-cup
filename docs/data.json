@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-07T19:25:20-05:00",
+ "updated": "2026-12-07T19:30:24-05:00",
  "current_period": 8,
  "cats": [
   {
@@ -1980,17 +1980,17 @@
        "FTA": 0.0
       },
       "b": {
-       "PTS": 4.0,
+       "PTS": 7.0,
        "AST": 0.0,
        "REB": 3.0,
-       "3PM": 0.0,
+       "3PM": 1.0,
        "STL": 0.0,
        "BLK": 0.0,
-       "FG%": 0.5,
+       "FG%": 0.6666666666666666,
        "FT%": 1.0,
        "TO": 1.0,
-       "FGM": 1.0,
-       "FGA": 2.0,
+       "FGM": 2.0,
+       "FGA": 3.0,
        "FTM": 2.0,
        "FTA": 2.0
       }
@@ -1999,7 +1999,7 @@
       "PTS": "b",
       "AST": "tie",
       "REB": "b",
-      "3PM": "tie",
+      "3PM": "b",
       "STL": "tie",
       "BLK": "tie",
       "FG%": "b",
@@ -2008,8 +2008,8 @@
      },
      "score": {
       "a": 1,
-      "b": 4,
-      "ties": 4
+      "b": 5,
+      "ties": 3
      },
      "winner": null,
      "tiebreak": null,
@@ -2290,18 +2290,18 @@
      "3PM": 0.0
     },
     "4": {
-     "PTS": 4.0,
+     "PTS": 7.0,
      "BLK": 0.0,
      "STL": 0.0,
      "AST": 0.0,
      "OREB": 1.0,
      "DREB": 2.0,
      "TO": 1.0,
-     "FGM": 1.0,
-     "FGA": 2.0,
+     "FGM": 2.0,
+     "FGA": 3.0,
      "FTM": 2.0,
      "FTA": 2.0,
-     "3PM": 0.0
+     "3PM": 1.0
     },
     "7": {
      "PTS": 3.0,
@@ -2523,7 +2523,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 2403
+      "value": 2406
      },
      {
       "manager": "Will",
@@ -2766,7 +2766,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 268
+      "value": 269
      },
      {
       "manager": "Will",
@@ -3023,8 +3023,8 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 0.46774193548387094,
-      "detail": "870/1860"
+      "value": 0.46802794196668457,
+      "detail": "871/1861"
      },
      {
       "manager": "David",
