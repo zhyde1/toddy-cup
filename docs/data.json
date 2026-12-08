@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-07T19:40:30-05:00",
+ "updated": "2026-12-07T19:45:33-05:00",
  "current_period": 8,
  "cats": [
   {
@@ -1980,17 +1980,17 @@
        "FTA": 0.0
       },
       "b": {
-       "PTS": 10.0,
+       "PTS": 12.0,
        "AST": 0.0,
-       "REB": 2.0,
+       "REB": 8.0,
        "3PM": 2.0,
-       "STL": 0.0,
+       "STL": 1.0,
        "BLK": 0.0,
-       "FG%": 0.75,
+       "FG%": 0.5714285714285714,
        "FT%": 1.0,
        "TO": 1.0,
-       "FGM": 3.0,
-       "FGA": 4.0,
+       "FGM": 4.0,
+       "FGA": 7.0,
        "FTM": 2.0,
        "FTA": 2.0
       }
@@ -2000,7 +2000,7 @@
       "AST": "tie",
       "REB": "b",
       "3PM": "b",
-      "STL": "tie",
+      "STL": "b",
       "BLK": "tie",
       "FG%": "b",
       "FT%": "b",
@@ -2008,8 +2008,8 @@
      },
      "score": {
       "a": 1,
-      "b": 5,
-      "ties": 3
+      "b": 6,
+      "ties": 2
      },
      "winner": null,
      "tiebreak": null,
@@ -2033,7 +2033,7 @@
      "stats": {
       "a": {
        "PTS": 0.0,
-       "AST": 0.0,
+       "AST": 2.0,
        "REB": 0.0,
        "3PM": 0.0,
        "STL": 0.0,
@@ -2042,7 +2042,7 @@
        "FT%": 0.0,
        "TO": 0.0,
        "FGM": 0.0,
-       "FGA": 0.0,
+       "FGA": 1.0,
        "FTM": 0.0,
        "FTA": 0.0
       },
@@ -2064,7 +2064,7 @@
      },
      "cat_results": {
       "PTS": "tie",
-      "AST": "tie",
+      "AST": "a",
       "REB": "tie",
       "3PM": "tie",
       "STL": "tie",
@@ -2074,13 +2074,13 @@
       "TO": "tie"
      },
      "score": {
-      "a": 0,
+      "a": 1,
       "b": 0,
-      "ties": 9
+      "ties": 8
      },
      "winner": null,
      "tiebreak": null,
-     "leader": "tie"
+     "leader": "a"
     },
     {
      "conference": "Ginseng",
@@ -2101,15 +2101,15 @@
       "a": {
        "PTS": 6.0,
        "AST": 4.0,
-       "REB": 1.0,
+       "REB": 2.0,
        "3PM": 0.0,
        "STL": 0.0,
        "BLK": 1.0,
-       "FG%": 0.42857142857142855,
+       "FG%": 0.3333333333333333,
        "FT%": 0.0,
        "TO": 2.0,
        "FGM": 3.0,
-       "FGA": 7.0,
+       "FGA": 9.0,
        "FTM": 0.0,
        "FTA": 0.0
       },
@@ -2166,17 +2166,17 @@
      },
      "stats": {
       "a": {
-       "PTS": 3.0,
-       "AST": 4.0,
+       "PTS": 9.0,
+       "AST": 5.0,
        "REB": 1.0,
        "3PM": 1.0,
        "STL": 0.0,
        "BLK": 0.0,
-       "FG%": 0.3333333333333333,
+       "FG%": 0.4444444444444444,
        "FT%": 0.0,
-       "TO": 0.0,
-       "FGM": 1.0,
-       "FGA": 3.0,
+       "TO": 1.0,
+       "FGM": 4.0,
+       "FGA": 9.0,
        "FTM": 0.0,
        "FTA": 0.0
       },
@@ -2205,12 +2205,12 @@
       "BLK": "tie",
       "FG%": "a",
       "FT%": "tie",
-      "TO": "tie"
+      "TO": "b"
      },
      "score": {
       "a": 5,
-      "b": 0,
-      "ties": 4
+      "b": 1,
+      "ties": 3
      },
      "winner": null,
      "tiebreak": null,
@@ -2237,12 +2237,12 @@
      "PTS": 0.0,
      "BLK": 0.0,
      "STL": 0.0,
-     "AST": 0.0,
+     "AST": 2.0,
      "OREB": 0.0,
      "DREB": 0.0,
      "TO": 0.0,
      "FGM": 0.0,
-     "FGA": 0.0,
+     "FGA": 1.0,
      "FTM": 0.0,
      "FTA": 0.0,
      "3PM": 0.0
@@ -2262,57 +2262,57 @@
      "3PM": 0.0
     },
     "8": {
-     "PTS": 17.0,
+     "PTS": 29.0,
      "BLK": 0.0,
      "STL": 0.0,
      "AST": 0.0,
      "OREB": 0.0,
-     "DREB": 1.0,
-     "TO": 1.0,
-     "FGM": 7.0,
-     "FGA": 9.0,
-     "FTM": 1.0,
-     "FTA": 1.0,
-     "3PM": 2.0
+     "DREB": 4.0,
+     "TO": 3.0,
+     "FGM": 11.0,
+     "FGA": 14.0,
+     "FTM": 3.0,
+     "FTA": 3.0,
+     "3PM": 4.0
     },
     "3": {
      "PTS": 6.0,
      "BLK": 1.0,
      "STL": 0.0,
      "AST": 4.0,
-     "OREB": 1.0,
+     "OREB": 2.0,
      "DREB": 0.0,
      "TO": 2.0,
      "FGM": 3.0,
-     "FGA": 7.0,
+     "FGA": 9.0,
      "FTM": 0.0,
      "FTA": 0.0,
      "3PM": 0.0
     },
     "4": {
-     "PTS": 10.0,
+     "PTS": 12.0,
      "BLK": 0.0,
-     "STL": 0.0,
+     "STL": 1.0,
      "AST": 0.0,
-     "OREB": 1.0,
-     "DREB": 1.0,
+     "OREB": 4.0,
+     "DREB": 4.0,
      "TO": 1.0,
-     "FGM": 3.0,
-     "FGA": 4.0,
+     "FGM": 4.0,
+     "FGA": 7.0,
      "FTM": 2.0,
      "FTA": 2.0,
      "3PM": 2.0
     },
     "7": {
-     "PTS": 3.0,
+     "PTS": 9.0,
      "BLK": 0.0,
      "STL": 0.0,
-     "AST": 4.0,
+     "AST": 5.0,
      "OREB": 1.0,
      "DREB": 0.0,
-     "TO": 0.0,
-     "FGM": 1.0,
-     "FGA": 3.0,
+     "TO": 1.0,
+     "FGM": 4.0,
+     "FGA": 9.0,
      "FTM": 0.0,
      "FTA": 0.0,
      "3PM": 1.0
@@ -2465,7 +2465,7 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 3147
+      "value": 3153
      }
     ],
     "least": [
@@ -2481,7 +2481,7 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 3147
+      "value": 3153
      },
      {
       "manager": "Omar",
@@ -2517,13 +2517,13 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 2535
+      "value": 2547
      },
      {
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 2409
+      "value": 2411
      },
      {
       "manager": "Will",
@@ -2570,7 +2570,7 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 679
+      "value": 680
      },
      {
       "manager": "Will",
@@ -2582,7 +2582,7 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 654
+      "value": 656
      },
      {
       "manager": "Zak",
@@ -2662,28 +2662,28 @@
       "value": 968
      },
      {
+      "manager": "Daniel",
+      "team": "Fruit Coops with Extra Milk",
+      "conference": "Ginseng",
+      "value": 916
+     },
+     {
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
       "value": 915
      },
      {
-      "manager": "Daniel",
-      "team": "Fruit Coops with Extra Milk",
-      "conference": "Ginseng",
-      "value": 913
+      "manager": "Zak",
+      "team": "Alpee anD uren",
+      "conference": "Teaquila",
+      "value": 900
      },
      {
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
       "value": 899
-     },
-     {
-      "manager": "Zak",
-      "team": "Alpee anD uren",
-      "conference": "Teaquila",
-      "value": 894
      },
      {
       "manager": "Drew",
@@ -2695,7 +2695,7 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 840
+      "value": 841
      },
      {
       "manager": "David",
@@ -2722,7 +2722,7 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 207
+      "value": 209
      }
     ],
     "all": [
@@ -2784,7 +2784,7 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 207
+      "value": 209
      }
     ]
    },
@@ -2834,6 +2834,12 @@
       "value": 160
      },
      {
+      "manager": "Zak",
+      "team": "Alpee anD uren",
+      "conference": "Teaquila",
+      "value": 160
+     },
+     {
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
@@ -2843,12 +2849,6 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 159
-     },
-     {
-      "manager": "Zak",
-      "team": "Alpee anD uren",
-      "conference": "Teaquila",
       "value": 159
      },
      {
@@ -2972,8 +2972,8 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 0.45717403164211673,
-      "detail": "838/1833"
+      "value": 0.4569247546346783,
+      "detail": "838/1834"
      }
     ],
     "all": [
@@ -2995,15 +2995,8 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 0.48264984227129337,
-      "detail": "918/1902"
-     },
-     {
-      "manager": "Evan",
-      "team": "Porter? I hardly know her",
-      "conference": "Ginseng",
-      "value": 0.4821256038647343,
-      "detail": "998/2070"
+      "value": 0.48348190875721025,
+      "detail": "922/1907"
      },
      {
       "manager": "Dakota",
@@ -3011,6 +3004,13 @@
       "conference": "Teaquila",
       "value": 0.4820831342570473,
       "detail": "1009/2093"
+     },
+     {
+      "manager": "Evan",
+      "team": "Porter? I hardly know her",
+      "conference": "Ginseng",
+      "value": 0.48166023166023164,
+      "detail": "998/2072"
      },
      {
       "manager": "Will",
@@ -3023,15 +3023,15 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 0.4683136412459721,
-      "detail": "872/1862"
+      "value": 0.46809651474530833,
+      "detail": "873/1865"
      },
      {
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 0.4602203182374541,
-      "detail": "1128/2451"
+      "value": 0.4603174603174603,
+      "detail": "1131/2457"
      },
      {
       "manager": "Omar",
@@ -3044,8 +3044,8 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 0.45717403164211673,
-      "detail": "838/1833"
+      "value": 0.4569247546346783,
+      "detail": "838/1834"
      }
     ]
    },
@@ -3118,8 +3118,8 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 0.7711598746081505,
-      "detail": "492/638"
+      "value": 0.771875,
+      "detail": "494/640"
      },
      {
       "manager": "Will",
@@ -3181,13 +3181,13 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 336
+      "value": 338
      },
      {
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 319
+      "value": 320
      },
      {
       "manager": "Evan",
