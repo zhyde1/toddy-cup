@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-07T22:32:39-05:00",
+ "updated": "2026-12-07T22:37:42-05:00",
  "current_period": 8,
  "cats": [
   {
@@ -1965,32 +1965,32 @@
      },
      "stats": {
       "a": {
-       "PTS": 37.0,
+       "PTS": 38.0,
        "AST": 5.0,
        "REB": 11.0,
        "3PM": 3.0,
        "STL": 4.0,
        "BLK": 2.0,
-       "FG%": 0.5217391304347826,
-       "FT%": 0.8333333333333334,
+       "FG%": 0.5,
+       "FT%": 0.7857142857142857,
        "TO": 5.0,
        "FGM": 12.0,
-       "FGA": 23.0,
-       "FTM": 10.0,
-       "FTA": 12.0
+       "FGA": 24.0,
+       "FTM": 11.0,
+       "FTA": 14.0
       },
       "b": {
-       "PTS": 62.0,
+       "PTS": 64.0,
        "AST": 13.0,
-       "REB": 33.0,
+       "REB": 34.0,
        "3PM": 7.0,
        "STL": 3.0,
        "BLK": 3.0,
-       "FG%": 0.43478260869565216,
+       "FG%": 0.44680851063829785,
        "FT%": 0.7894736842105263,
        "TO": 10.0,
-       "FGM": 20.0,
-       "FGA": 46.0,
+       "FGM": 21.0,
+       "FGA": 47.0,
        "FTM": 15.0,
        "FTA": 19.0
       }
@@ -2003,12 +2003,12 @@
       "STL": "a",
       "BLK": "b",
       "FG%": "a",
-      "FT%": "a",
+      "FT%": "b",
       "TO": "a"
      },
      "score": {
-      "a": 4,
-      "b": 5,
+      "a": 3,
+      "b": 6,
       "ties": 0
      },
      "winner": null,
@@ -2290,15 +2290,15 @@
      "3PM": 8.0
     },
     "4": {
-     "PTS": 62.0,
+     "PTS": 64.0,
      "BLK": 3.0,
      "STL": 3.0,
      "AST": 13.0,
-     "OREB": 10.0,
+     "OREB": 11.0,
      "DREB": 23.0,
      "TO": 10.0,
-     "FGM": 20.0,
-     "FGA": 46.0,
+     "FGM": 21.0,
+     "FGA": 47.0,
      "FTM": 15.0,
      "FTA": 19.0,
      "3PM": 7.0
@@ -2318,7 +2318,7 @@
      "3PM": 8.0
     },
     "2": {
-     "PTS": 37.0,
+     "PTS": 38.0,
      "BLK": 2.0,
      "STL": 4.0,
      "AST": 5.0,
@@ -2326,9 +2326,9 @@
      "DREB": 8.0,
      "TO": 5.0,
      "FGM": 12.0,
-     "FGA": 23.0,
-     "FTM": 10.0,
-     "FTA": 12.0,
+     "FGA": 24.0,
+     "FTM": 11.0,
+     "FTA": 14.0,
      "3PM": 3.0
     },
     "5": {
@@ -2505,7 +2505,7 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 2695
+      "value": 2696
      },
      {
       "manager": "Parsa",
@@ -2523,7 +2523,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 2461
+      "value": 2463
      },
      {
       "manager": "Will",
@@ -2671,7 +2671,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 925
+      "value": 926
      },
      {
       "manager": "Parsa",
@@ -2988,8 +2988,8 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 0.487062404870624,
-      "detail": "960/1971"
+      "value": 0.486815415821501,
+      "detail": "960/1972"
      },
      {
       "manager": "Daniel",
@@ -3023,8 +3023,8 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 0.46691176470588236,
-      "detail": "889/1904"
+      "value": 0.4671916010498688,
+      "detail": "890/1905"
      },
      {
       "manager": "David",
@@ -3104,8 +3104,8 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 0.7920792079207921,
-      "detail": "480/606"
+      "value": 0.7911184210526315,
+      "detail": "481/608"
      },
      {
       "manager": "Zak",
