@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-08T23:37:44-05:00",
+ "updated": "2026-12-08T23:42:46-05:00",
  "current_period": 8,
  "cats": [
   {
@@ -1980,19 +1980,19 @@
        "FTA": 15.0
       },
       "b": {
-       "PTS": 110.0,
+       "PTS": 112.0,
        "AST": 27.0,
        "REB": 47.0,
        "3PM": 14.0,
        "STL": 8.0,
        "BLK": 5.0,
        "FG%": 0.42857142857142855,
-       "FT%": 0.8,
+       "FT%": 0.8125,
        "TO": 14.0,
        "FGM": 36.0,
        "FGA": 84.0,
-       "FTM": 24.0,
-       "FTA": 30.0
+       "FTM": 26.0,
+       "FTA": 32.0
       }
      },
      "cat_results": {
@@ -2003,13 +2003,13 @@
       "STL": "b",
       "BLK": "b",
       "FG%": "a",
-      "FT%": "tie",
+      "FT%": "b",
       "TO": "a"
      },
      "score": {
       "a": 2,
-      "b": 6,
-      "ties": 1
+      "b": 7,
+      "ties": 0
      },
      "winner": null,
      "tiebreak": null,
@@ -2105,11 +2105,11 @@
        "3PM": 10.0,
        "STL": 6.0,
        "BLK": 3.0,
-       "FG%": 0.4235294117647059,
+       "FG%": 0.4186046511627907,
        "FT%": 0.8333333333333334,
        "TO": 10.0,
        "FGM": 36.0,
-       "FGA": 85.0,
+       "FGA": 86.0,
        "FTM": 20.0,
        "FTA": 24.0
       },
@@ -2166,17 +2166,17 @@
      },
      "stats": {
       "a": {
-       "PTS": 157.0,
+       "PTS": 159.0,
        "AST": 28.0,
        "REB": 31.0,
        "3PM": 14.0,
        "STL": 5.0,
        "BLK": 0.0,
-       "FG%": 0.453125,
+       "FG%": 0.4573643410852713,
        "FT%": 0.8181818181818182,
        "TO": 22.0,
-       "FGM": 58.0,
-       "FGA": 128.0,
+       "FGM": 59.0,
+       "FGA": 129.0,
        "FTM": 27.0,
        "FTA": 33.0
       },
@@ -2284,13 +2284,13 @@
      "DREB": 27.0,
      "TO": 10.0,
      "FGM": 36.0,
-     "FGA": 85.0,
+     "FGA": 86.0,
      "FTM": 20.0,
      "FTA": 24.0,
      "3PM": 10.0
     },
     "4": {
-     "PTS": 110.0,
+     "PTS": 112.0,
      "BLK": 5.0,
      "STL": 8.0,
      "AST": 27.0,
@@ -2299,20 +2299,20 @@
      "TO": 14.0,
      "FGM": 36.0,
      "FGA": 84.0,
-     "FTM": 24.0,
-     "FTA": 30.0,
+     "FTM": 26.0,
+     "FTA": 32.0,
      "3PM": 14.0
     },
     "7": {
-     "PTS": 157.0,
+     "PTS": 159.0,
      "BLK": 0.0,
      "STL": 5.0,
      "AST": 28.0,
      "OREB": 11.0,
      "DREB": 20.0,
      "TO": 22.0,
-     "FGM": 58.0,
-     "FGA": 128.0,
+     "FGM": 59.0,
+     "FGA": 129.0,
      "FTM": 27.0,
      "FTA": 33.0,
      "3PM": 14.0
@@ -2465,7 +2465,7 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 3301
+      "value": 3303
      }
     ],
     "least": [
@@ -2481,7 +2481,7 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 3301
+      "value": 3303
      },
      {
       "manager": "Omar",
@@ -2523,7 +2523,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 2509
+      "value": 2511
      },
      {
       "manager": "Will",
@@ -3009,8 +3009,8 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 0.47998137802607077,
-      "detail": "1031/2148"
+      "value": 0.47975802698929737,
+      "detail": "1031/2149"
      },
      {
       "manager": "Will",
@@ -3030,8 +3030,8 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 0.46001552795031053,
-      "detail": "1185/2576"
+      "value": 0.46022506790842066,
+      "detail": "1186/2577"
      },
      {
       "manager": "Omar",
@@ -3111,8 +3111,8 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 0.7779850746268657,
-      "detail": "417/536"
+      "value": 0.7788104089219331,
+      "detail": "419/538"
      },
      {
       "manager": "Daniel",
