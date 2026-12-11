@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-10T22:47:02-05:00",
+ "updated": "2026-12-10T22:52:05-05:00",
  "current_period": 8,
  "cats": [
   {
@@ -1971,32 +1971,32 @@
        "3PM": 24.0,
        "STL": 20.0,
        "BLK": 15.0,
-       "FG%": 0.503448275862069,
+       "FG%": 0.5,
        "FT%": 0.8548387096774194,
-       "TO": 26.0,
+       "TO": 27.0,
        "FGM": 73.0,
-       "FGA": 145.0,
+       "FGA": 146.0,
        "FTM": 53.0,
        "FTA": 62.0
       },
       "b": {
-       "PTS": 223.0,
-       "AST": 46.0,
-       "REB": 90.0,
+       "PTS": 227.0,
+       "AST": 47.0,
+       "REB": 92.0,
        "3PM": 24.0,
        "STL": 14.0,
-       "BLK": 10.0,
-       "FG%": 0.4578313253012048,
+       "BLK": 11.0,
+       "FG%": 0.4588235294117647,
        "FT%": 0.8103448275862069,
        "TO": 29.0,
-       "FGM": 76.0,
-       "FGA": 166.0,
+       "FGM": 78.0,
+       "FGA": 170.0,
        "FTM": 47.0,
        "FTA": 58.0
       }
      },
      "cat_results": {
-      "PTS": "tie",
+      "PTS": "b",
       "AST": "b",
       "REB": "b",
       "3PM": "tie",
@@ -2008,8 +2008,8 @@
      },
      "score": {
       "a": 5,
-      "b": 2,
-      "ties": 2
+      "b": 3,
+      "ties": 1
      },
      "winner": null,
      "tiebreak": null,
@@ -2032,32 +2032,32 @@
      },
      "stats": {
       "a": {
-       "PTS": 159.0,
-       "AST": 42.0,
-       "REB": 56.0,
+       "PTS": 161.0,
+       "AST": 44.0,
+       "REB": 58.0,
        "3PM": 24.0,
-       "STL": 9.0,
+       "STL": 10.0,
        "BLK": 6.0,
-       "FG%": 0.4609375,
+       "FG%": 0.4580152671755725,
        "FT%": 0.7727272727272727,
        "TO": 19.0,
-       "FGM": 59.0,
-       "FGA": 128.0,
+       "FGM": 60.0,
+       "FGA": 131.0,
        "FTM": 17.0,
        "FTA": 22.0
       },
       "b": {
-       "PTS": 165.0,
+       "PTS": 170.0,
        "AST": 28.0,
-       "REB": 77.0,
-       "3PM": 17.0,
+       "REB": 80.0,
+       "3PM": 18.0,
        "STL": 11.0,
        "BLK": 5.0,
-       "FG%": 0.456,
+       "FG%": 0.4609375,
        "FT%": 0.7555555555555555,
        "TO": 26.0,
-       "FGM": 57.0,
-       "FGA": 125.0,
+       "FGM": 59.0,
+       "FGA": 128.0,
        "FTM": 34.0,
        "FTA": 45.0
       }
@@ -2069,13 +2069,13 @@
       "3PM": "a",
       "STL": "b",
       "BLK": "a",
-      "FG%": "a",
+      "FG%": "b",
       "FT%": "a",
       "TO": "a"
      },
      "score": {
-      "a": 6,
-      "b": 3,
+      "a": 5,
+      "b": 4,
       "ties": 0
      },
      "winner": null,
@@ -2099,23 +2099,23 @@
      },
      "stats": {
       "a": {
-       "PTS": 205.0,
-       "AST": 44.0,
-       "REB": 73.0,
-       "3PM": 28.0,
+       "PTS": 210.0,
+       "AST": 47.0,
+       "REB": 75.0,
+       "3PM": 29.0,
        "STL": 13.0,
-       "BLK": 11.0,
-       "FG%": 0.43023255813953487,
+       "BLK": 12.0,
+       "FG%": 0.4342857142857143,
        "FT%": 0.8529411764705882,
        "TO": 22.0,
-       "FGM": 74.0,
-       "FGA": 172.0,
+       "FGM": 76.0,
+       "FGA": 175.0,
        "FTM": 29.0,
        "FTA": 34.0
       },
       "b": {
        "PTS": 124.0,
-       "AST": 49.0,
+       "AST": 50.0,
        "REB": 59.0,
        "3PM": 13.0,
        "STL": 12.0,
@@ -2167,7 +2167,7 @@
      "stats": {
       "a": {
        "PTS": 302.0,
-       "AST": 72.0,
+       "AST": 73.0,
        "REB": 73.0,
        "3PM": 21.0,
        "STL": 14.0,
@@ -2181,17 +2181,17 @@
        "FTA": 66.0
       },
       "b": {
-       "PTS": 200.0,
+       "PTS": 202.0,
        "AST": 46.0,
-       "REB": 70.0,
+       "REB": 69.0,
        "3PM": 26.0,
        "STL": 8.0,
        "BLK": 12.0,
-       "FG%": 0.40236686390532544,
+       "FG%": 0.40350877192982454,
        "FT%": 0.8444444444444444,
-       "TO": 24.0,
-       "FGM": 68.0,
-       "FGA": 169.0,
+       "TO": 25.0,
+       "FGM": 69.0,
+       "FGA": 171.0,
        "FTM": 38.0,
        "FTA": 45.0
       }
@@ -2234,71 +2234,71 @@
    "note": null,
    "raw": {
     "6": {
-     "PTS": 159.0,
+     "PTS": 161.0,
      "BLK": 6.0,
-     "STL": 9.0,
-     "AST": 42.0,
+     "STL": 10.0,
+     "AST": 44.0,
      "OREB": 17.0,
-     "DREB": 39.0,
+     "DREB": 41.0,
      "TO": 19.0,
-     "FGM": 59.0,
-     "FGA": 128.0,
+     "FGM": 60.0,
+     "FGA": 131.0,
      "FTM": 17.0,
      "FTA": 22.0,
      "3PM": 24.0
     },
     "1": {
-     "PTS": 180.0,
+     "PTS": 182.0,
      "BLK": 9.0,
      "STL": 12.0,
      "AST": 48.0,
      "OREB": 15.0,
-     "DREB": 55.0,
+     "DREB": 56.0,
      "TO": 32.0,
-     "FGM": 68.0,
-     "FGA": 147.0,
+     "FGM": 69.0,
+     "FGA": 148.0,
      "FTM": 27.0,
      "FTA": 32.0,
      "3PM": 17.0
     },
     "8": {
-     "PTS": 219.0,
+     "PTS": 227.0,
      "BLK": 12.0,
      "STL": 19.0,
      "AST": 59.0,
      "OREB": 26.0,
      "DREB": 63.0,
      "TO": 32.0,
-     "FGM": 78.0,
-     "FGA": 162.0,
+     "FGM": 81.0,
+     "FGA": 166.0,
      "FTM": 41.0,
      "FTA": 44.0,
-     "3PM": 22.0
+     "3PM": 24.0
     },
     "3": {
-     "PTS": 205.0,
-     "BLK": 11.0,
+     "PTS": 210.0,
+     "BLK": 12.0,
      "STL": 13.0,
-     "AST": 44.0,
-     "OREB": 10.0,
-     "DREB": 63.0,
+     "AST": 47.0,
+     "OREB": 11.0,
+     "DREB": 64.0,
      "TO": 22.0,
-     "FGM": 74.0,
-     "FGA": 172.0,
+     "FGM": 76.0,
+     "FGA": 175.0,
      "FTM": 29.0,
      "FTA": 34.0,
-     "3PM": 28.0
+     "3PM": 29.0
     },
     "4": {
-     "PTS": 223.0,
-     "BLK": 10.0,
+     "PTS": 227.0,
+     "BLK": 11.0,
      "STL": 14.0,
-     "AST": 46.0,
+     "AST": 47.0,
      "OREB": 27.0,
-     "DREB": 63.0,
+     "DREB": 65.0,
      "TO": 29.0,
-     "FGM": 76.0,
-     "FGA": 166.0,
+     "FGM": 78.0,
+     "FGA": 170.0,
      "FTM": 47.0,
      "FTA": 58.0,
      "3PM": 24.0
@@ -2307,7 +2307,7 @@
      "PTS": 302.0,
      "BLK": 9.0,
      "STL": 14.0,
-     "AST": 72.0,
+     "AST": 73.0,
      "OREB": 26.0,
      "DREB": 47.0,
      "TO": 36.0,
@@ -2324,32 +2324,32 @@
      "AST": 40.0,
      "OREB": 21.0,
      "DREB": 46.0,
-     "TO": 26.0,
+     "TO": 27.0,
      "FGM": 73.0,
-     "FGA": 145.0,
+     "FGA": 146.0,
      "FTM": 53.0,
      "FTA": 62.0,
      "3PM": 24.0
     },
     "5": {
-     "PTS": 165.0,
+     "PTS": 170.0,
      "BLK": 5.0,
      "STL": 11.0,
      "AST": 28.0,
      "OREB": 28.0,
-     "DREB": 49.0,
+     "DREB": 52.0,
      "TO": 26.0,
-     "FGM": 57.0,
-     "FGA": 125.0,
+     "FGM": 59.0,
+     "FGA": 128.0,
      "FTM": 34.0,
      "FTA": 45.0,
-     "3PM": 17.0
+     "3PM": 18.0
     },
     "10": {
      "PTS": 124.0,
      "BLK": 10.0,
      "STL": 12.0,
-     "AST": 49.0,
+     "AST": 50.0,
      "OREB": 17.0,
      "DREB": 42.0,
      "TO": 31.0,
@@ -2360,15 +2360,15 @@
      "3PM": 13.0
     },
     "9": {
-     "PTS": 200.0,
+     "PTS": 202.0,
      "BLK": 12.0,
      "STL": 8.0,
      "AST": 46.0,
-     "OREB": 15.0,
+     "OREB": 14.0,
      "DREB": 55.0,
-     "TO": 24.0,
-     "FGM": 68.0,
-     "FGA": 169.0,
+     "TO": 25.0,
+     "FGM": 69.0,
+     "FGA": 171.0,
      "FTM": 38.0,
      "FTA": 45.0,
      "3PM": 26.0
@@ -2473,7 +2473,7 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 2420
+      "value": 2422
      }
     ],
     "all": [
@@ -2487,19 +2487,19 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 3106
+      "value": 3108
      },
      {
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 3035
+      "value": 3040
      },
      {
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 2900
+      "value": 2905
      },
      {
       "manager": "Drew",
@@ -2517,25 +2517,25 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 2737
+      "value": 2745
      },
      {
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 2622
+      "value": 2626
      },
      {
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 2468
+      "value": 2470
      },
      {
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 2420
+      "value": 2422
      }
     ]
    },
@@ -2556,7 +2556,7 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 614
+      "value": 615
      }
     ],
     "all": [
@@ -2570,7 +2570,7 @@
       "manager": "David",
       "team": "Big Vic Energy",
       "conference": "Ginseng",
-      "value": 747
+      "value": 748
      },
      {
       "manager": "Will",
@@ -2582,13 +2582,13 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 696
+      "value": 698
      },
      {
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 695
+      "value": 696
      },
      {
       "manager": "Daniel",
@@ -2612,13 +2612,13 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 634
+      "value": 637
      },
      {
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 614
+      "value": 615
      }
     ]
    },
@@ -2631,7 +2631,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 1237
+      "value": 1240
      }
     ],
     "least": [
@@ -2647,19 +2647,19 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 1237
+      "value": 1240
      },
      {
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 1055
+      "value": 1054
      },
      {
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 1024
+      "value": 1026
      },
      {
       "manager": "Daniel",
@@ -2671,7 +2671,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 982
+      "value": 984
      },
      {
       "manager": "Parsa",
@@ -2683,13 +2683,13 @@
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 968
+      "value": 969
      },
      {
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 912
+      "value": 914
      },
      {
       "manager": "Drew",
@@ -2722,7 +2722,7 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 227
+      "value": 229
      }
     ],
     "all": [
@@ -2736,7 +2736,7 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 371
+      "value": 372
      },
      {
       "manager": "Drew",
@@ -2760,7 +2760,7 @@
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 287
+      "value": 288
      },
      {
       "manager": "Parsa",
@@ -2784,7 +2784,7 @@
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 227
+      "value": 229
      }
     ]
    },
@@ -2846,16 +2846,16 @@
       "value": 173
      },
      {
+      "manager": "Luke",
+      "team": "Cunin' Too Quickley",
+      "conference": "Teaquila",
+      "value": 171
+     },
+     {
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
       "value": 171
-     },
-     {
-      "manager": "Luke",
-      "team": "Cunin' Too Quickley",
-      "conference": "Teaquila",
-      "value": 170
      },
      {
       "manager": "Evan",
@@ -2888,7 +2888,7 @@
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 76
+      "value": 77
      }
     ],
     "all": [
@@ -2944,13 +2944,13 @@
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 92
+      "value": 93
      },
      {
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 76
+      "value": 77
      }
     ]
    },
@@ -2972,8 +2972,8 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 0.45555555555555555,
-      "detail": "1107/2430"
+      "value": 0.4555921052631579,
+      "detail": "1108/2432"
      }
     ],
     "all": [
@@ -2988,43 +2988,43 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 0.4878165312947922,
-      "detail": "1021/2093"
+      "value": 0.48758357211079273,
+      "detail": "1021/2094"
      },
      {
       "manager": "Daniel",
       "team": "Fruit Coops with Extra Milk",
       "conference": "Ginseng",
-      "value": 0.48126520681265206,
-      "detail": "989/2055"
+      "value": 0.4817872753763963,
+      "detail": "992/2059"
      },
      {
       "manager": "Dakota",
       "team": "Kess my Balls",
       "conference": "Teaquila",
-      "value": 0.4806131650135257,
-      "detail": "1066/2218"
+      "value": 0.48086447546150385,
+      "detail": "1068/2221"
      },
      {
       "manager": "Evan",
       "team": "Porter? I hardly know her",
       "conference": "Ginseng",
-      "value": 0.47829977628635345,
-      "detail": "1069/2235"
+      "value": 0.4785522788203753,
+      "detail": "1071/2238"
      },
      {
       "manager": "Will",
       "team": "Ant's in my pants",
       "conference": "Teaquila",
-      "value": 0.4740394600207684,
-      "detail": "913/1926"
+      "value": 0.47431240269849506,
+      "detail": "914/1927"
      },
      {
       "manager": "Zak",
       "team": "Alpee anD uren",
       "conference": "Teaquila",
-      "value": 0.46689723320158105,
-      "detail": "945/2024"
+      "value": 0.46696252465483234,
+      "detail": "947/2028"
      },
      {
       "manager": "David",
@@ -3037,15 +3037,15 @@
       "manager": "Luke",
       "team": "Cunin' Too Quickley",
       "conference": "Teaquila",
-      "value": 0.45741968383477816,
-      "detail": "897/1961"
+      "value": 0.45723014256619143,
+      "detail": "898/1964"
      },
      {
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 0.45555555555555555,
-      "detail": "1107/2430"
+      "value": 0.4555921052631579,
+      "detail": "1108/2432"
      }
     ]
    },
@@ -3153,7 +3153,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 426
+      "value": 427
      }
     ],
     "least": [
@@ -3169,7 +3169,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 426
+      "value": 427
      },
      {
       "manager": "Daniel",
@@ -3181,7 +3181,7 @@
       "manager": "Drew",
       "team": "14GlassCannons",
       "conference": "Teaquila",
-      "value": 365
+      "value": 366
      },
      {
       "manager": "David",
