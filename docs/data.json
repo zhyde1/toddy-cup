@@ -1,7 +1,7 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-13T22:15:33-05:00",
+ "updated": "2026-12-13T22:25:39-05:00",
  "current_period": 8,
  "cats": [
   {
@@ -2118,7 +2118,7 @@
        "AST": 109.0,
        "REB": 154.0,
        "3PM": 35.0,
-       "STL": 29.0,
+       "STL": 30.0,
        "BLK": 16.0,
        "FG%": 0.4965277777777778,
        "FT%": 0.7209302325581395,
@@ -2189,7 +2189,7 @@
        "BLK": 25.0,
        "FG%": 0.432,
        "FT%": 0.8240740740740741,
-       "TO": 64.0,
+       "TO": 65.0,
        "FGM": 162.0,
        "FGA": 375.0,
        "FTM": 89.0,
@@ -2205,19 +2205,15 @@
       "BLK": "b",
       "FG%": "a",
       "FT%": "b",
-      "TO": "tie"
+      "TO": "a"
      },
      "score": {
-      "a": 4,
+      "a": 5,
       "b": 4,
-      "ties": 1
+      "ties": 0
      },
      "winner": null,
-     "tiebreak": {
-      "a": 1.92,
-      "b": 1.75,
-      "leader": "a"
-     },
+     "tiebreak": null,
      "leader": "a"
     }
    ],
@@ -2352,7 +2348,7 @@
     "10": {
      "PTS": 383.0,
      "BLK": 16.0,
-     "STL": 29.0,
+     "STL": 30.0,
      "AST": 109.0,
      "OREB": 51.0,
      "DREB": 103.0,
@@ -2370,7 +2366,7 @@
      "AST": 112.0,
      "OREB": 33.0,
      "DREB": 127.0,
-     "TO": 64.0,
+     "TO": 65.0,
      "FGM": 162.0,
      "FGA": 375.0,
      "FTM": 89.0,
@@ -2841,7 +2837,7 @@
       "manager": "Parsa",
       "team": "Vagiannis",
       "conference": "Ginseng",
-      "value": 188
+      "value": 189
      },
      {
       "manager": "David",
@@ -3157,7 +3153,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 466
+      "value": 467
      }
     ],
     "least": [
@@ -3173,7 +3169,7 @@
       "manager": "Omar",
       "team": "Nets and Yahoo",
       "conference": "Ginseng",
-      "value": 466
+      "value": 467
      },
      {
       "manager": "Drew",
