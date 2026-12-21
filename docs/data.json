@@ -1,8 +1,8 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-21T00:42:35-05:00",
- "current_period": 9,
+ "updated": "2026-12-21T03:53:02-05:00",
+ "current_period": 10,
  "cats": [
   {
    "key": "PTS",
@@ -2379,7 +2379,7 @@
    "period": 9,
    "kind": "semifinal",
    "label": "Semifinals",
-   "status": "live",
+   "status": "final",
    "frozen": false,
    "start": "2026-12-14",
    "end": "2026-12-20",
@@ -2447,7 +2447,7 @@
       "b": 4,
       "ties": 1
      },
-     "winner": null,
+     "winner": "a",
      "tiebreak": {
       "a": 2.25,
       "b": 1.84,
@@ -2518,7 +2518,7 @@
       "b": 6,
       "ties": 0
      },
-     "winner": null,
+     "winner": "b",
      "tiebreak": null,
      "leader": "b"
     }
@@ -2672,14 +2672,223 @@
    "period": 10,
    "kind": "final",
    "label": "Final",
-   "status": "upcoming",
+   "status": "live",
    "frozen": false,
    "start": "2026-12-21",
    "end": "2026-12-27",
-   "matchups": [],
+   "matchups": [
+    {
+     "conference": "Final",
+     "projected": false,
+     "a": {
+      "manager": "Dakota",
+      "team_id": 5,
+      "conference": "Teaquila",
+      "team": "Kess my Balls"
+     },
+     "b": {
+      "manager": "Omar",
+      "team_id": 9,
+      "conference": "Ginseng",
+      "team": "Nets and Yahoo"
+     },
+     "stats": {
+      "a": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      },
+      "b": {
+       "PTS": 0.0,
+       "AST": 0.0,
+       "REB": 0.0,
+       "3PM": 0.0,
+       "STL": 0.0,
+       "BLK": 0.0,
+       "FG%": 0.0,
+       "FT%": 0.0,
+       "TO": 0.0,
+       "FGM": 0.0,
+       "FGA": 0.0,
+       "FTM": 0.0,
+       "FTA": 0.0
+      }
+     },
+     "cat_results": {
+      "PTS": "tie",
+      "AST": "tie",
+      "REB": "tie",
+      "3PM": "tie",
+      "STL": "tie",
+      "BLK": "tie",
+      "FG%": "tie",
+      "FT%": "tie",
+      "TO": "tie"
+     },
+     "score": {
+      "a": 0,
+      "b": 0,
+      "ties": 9
+     },
+     "winner": null,
+     "tiebreak": null,
+     "leader": "tie"
+    }
+   ],
    "byes": [],
-   "note": "The two semifinal winners play for the cup.",
-   "raw": {}
+   "note": null,
+   "raw": {
+    "7": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "8": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "5": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "3": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "6": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "4": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "9": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "1": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "10": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    },
+    "2": {
+     "PTS": 0.0,
+     "BLK": 0.0,
+     "STL": 0.0,
+     "AST": 0.0,
+     "OREB": 0.0,
+     "DREB": 0.0,
+     "TO": 0.0,
+     "FGM": 0.0,
+     "FGA": 0.0,
+     "FTM": 0.0,
+     "FTA": 0.0,
+     "3PM": 0.0
+    }
+   }
   }
  ],
  "leaders": {
