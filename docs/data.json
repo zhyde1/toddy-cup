@@ -1,8 +1,8 @@
 {
  "title": "Hot Toddy Cup",
  "season": "2026-27",
- "updated": "2026-12-27T23:31:19-05:00",
- "current_period": 10,
+ "updated": "2026-12-28T12:48:31-05:00",
+ "current_period": null,
  "cats": [
   {
    "key": "PTS",
@@ -2672,7 +2672,7 @@
    "period": 10,
    "kind": "final",
    "label": "Final",
-   "status": "live",
+   "status": "final",
    "frozen": false,
    "start": "2026-12-21",
    "end": "2026-12-27",
@@ -2711,7 +2711,7 @@
       "b": {
        "PTS": 726.0,
        "AST": 234.0,
-       "REB": 216.0,
+       "REB": 217.0,
        "3PM": 72.0,
        "STL": 48.0,
        "BLK": 21.0,
@@ -2740,7 +2740,7 @@
       "b": 3,
       "ties": 1
      },
-     "winner": null,
+     "winner": "a",
      "tiebreak": null,
      "leader": "a"
     }
@@ -2810,7 +2810,7 @@
      "STL": 56.0,
      "AST": 152.0,
      "OREB": 68.0,
-     "DREB": 191.0,
+     "DREB": 190.0,
      "TO": 87.0,
      "FGM": 219.0,
      "FGA": 490.0,
@@ -2838,7 +2838,7 @@
      "STL": 48.0,
      "AST": 234.0,
      "OREB": 38.0,
-     "DREB": 178.0,
+     "DREB": 179.0,
      "TO": 113.0,
      "FGM": 254.0,
      "FGA": 563.0,
